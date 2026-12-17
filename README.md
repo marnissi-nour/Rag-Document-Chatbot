@@ -12,7 +12,6 @@ answers with citations — without sending your documents to the cloud.
   <img src="https://img.shields.io/badge/Python-3.14-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python 3.14">
   <img src="https://img.shields.io/badge/LLM-Ollama-black?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama">
   <img src="https://img.shields.io/badge/Privacy-100%25%20local-22C55E?style=for-the-badge" alt="100 percent local">
-  <img src="https://img.shields.io/badge/License-To%20be%20added-gray?style=for-the-badge" alt="License">
 </p>
 
 </div>
@@ -79,7 +78,7 @@ FastAPI backend, a clean Streamlit interface, and Ollama-powered intelligence.
 Open PowerShell:
 
 ```powershell
-cd "C:\Users\marni\Desktop\RAG Document Chatbot"
+cd "path\to\Rag-Document-Chatbot"
 
 py -3.14 -m venv .venv
 .\.venv\Scripts\Activate.ps1
@@ -125,7 +124,7 @@ Verify the backend at <http://127.0.0.1:8000/health>. You should see:
 Open a second PowerShell window:
 
 ```powershell
-cd "C:\Users\marni\Desktop\RAG Document Chatbot"
+cd "path\to\Rag-Document-Chatbot"
 .\.venv\Scripts\Activate.ps1
 python -m streamlit run streamlit_app.py
 ```
